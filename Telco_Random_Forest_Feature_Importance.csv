@@ -1,0 +1,47 @@
+Feature,Importance
+numerical__Total Charges,0.13639954133338425
+numerical__Tenure Months,0.12395661111386244
+numerical__Monthly Charges,0.11606662290901608
+categorical__Contract_Month-to-month,0.06914660276801608
+categorical__Contract_Two year,0.03788676737739385
+categorical__Tech Support_No,0.03177788962331172
+categorical__Online Security_No,0.031697820641687795
+categorical__Dependents_Yes,0.028141705092857745
+categorical__Dependents_No,0.02687485299002581
+categorical__Internet Service_Fiber optic,0.026299121805673974
+categorical__Payment Method_Electronic check,0.025919281027421852
+categorical__Online Backup_No,0.016648602964629295
+categorical__Gender_Female,0.01564892180211916
+categorical__Gender_Male,0.015559321442873518
+categorical__Partner_No,0.014256151547784882
+categorical__Partner_Yes,0.014247987431093246
+categorical__Paperless Billing_No,0.014188796394900635
+categorical__Paperless Billing_Yes,0.013994993851342395
+categorical__Contract_One year,0.013911140638151081
+categorical__Payment Method_Bank transfer (automatic),0.012275872618633442
+categorical__Payment Method_Credit card (automatic),0.012064883425666716
+categorical__Online Backup_Yes,0.011453256824624955
+categorical__Multiple Lines_No,0.01133749770882061
+categorical__Device Protection_No,0.01133484422937726
+categorical__Senior Citizen_Yes,0.011110137314671179
+categorical__Online Security_Yes,0.011105158810639162
+categorical__Multiple Lines_Yes,0.011027859903893615
+categorical__Tech Support_Yes,0.010947123715436744
+categorical__Internet Service_DSL,0.01085757460390582
+categorical__Senior Citizen_No,0.010797336142465384
+categorical__Streaming Movies_Yes,0.010679251615549114
+categorical__Payment Method_Mailed check,0.010502828732364203
+categorical__Device Protection_Yes,0.010366425731723928
+categorical__Streaming TV_No,0.01023311379424301
+categorical__Streaming Movies_No,0.010035637011793417
+categorical__Streaming TV_Yes,0.009953597800967584
+categorical__Streaming TV_No internet service,0.008149827313536088
+categorical__Streaming Movies_No internet service,0.0050649468616783995
+categorical__Online Security_No internet service,0.004705062196339137
+categorical__Online Backup_No internet service,0.004307052440260244
+categorical__Device Protection_No internet service,0.004179647102289228
+categorical__Internet Service_No,0.0035212959481017905
+categorical__Multiple Lines_No phone service,0.003112329843839876
+categorical__Phone Service_No,0.0030432943200657545
+categorical__Phone Service_Yes,0.002824786302785928
+categorical__Tech Support_No internet service,0.0023866249307818222
